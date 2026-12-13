@@ -86,3 +86,4 @@ clusters_new
 plt.scatter(clusters_new['Satisfaction'],clusters_new['Loyalty'],c=clusters_new['cluster_pred'],cmap='rainbow')
 plt.xlabel('Satisfaction')
 plt.ylabel('Loyalty')
+# %%
